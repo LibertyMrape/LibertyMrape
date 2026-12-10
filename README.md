@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/LibertyMrape?tab=repositories"><img src="https://img.shields.io/badge/Portfolio-4%20flagship%20projects-2ea44f?style=for-the-badge" alt="Portfolio"/></a>
-  <a href="#-lets-connect"><img src="https://img.shields.io/badge/Open%20to-work%20%26%20collaboration-0a66c2?style=for-the-badge" alt="Open to work"/></a>
+  <a href="https://www.linkedin.com/in/libertymurape/"><img src="https://img.shields.io/badge/Open%20to-work%20%26%20collaboration-0a66c2?style=for-the-badge" alt="Open to work"/></a>
 </p>
 
 ---
