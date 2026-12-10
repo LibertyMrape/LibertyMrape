@@ -17,6 +17,9 @@
 <img src="https://img.shields.io/badge/tests_passing-346-2ea043?style=flat-square" />
 <img src="https://img.shields.io/badge/live_demos-3-F59E0B?style=flat-square" />
 <img src="https://img.shields.io/badge/fuel-tea_%26_sadza-A78BFA?style=flat-square" />
+<br/><br/>
+
+<a href="https://libertymurape.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%8C%90_visit_my_portfolio-libertymurape.vercel.app-10B981?style=for-the-badge" alt="Visit my portfolio: libertymurape.vercel.app" /></a>
 
 </div>
 
