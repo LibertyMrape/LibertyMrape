@@ -53,7 +53,4 @@ and explains its decisions in plain language.
 ### 🤝 Let's connect
 
 I'm open to junior/graduate developer roles, internships, and collaborations on fintech, AI and SME tooling.
-<!-- TODO(Liberty): add your LinkedIn URL, email and location below -->
-- 💼 LinkedIn: _add link_
-- 📫 Email: _add email_
-- 📍 Location: _add city, country_
+- 💼 LinkedIn: [linkedin.com/in/libertymurape](https://www.linkedin.com/in/libertymurape/)
