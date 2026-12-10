@@ -1,58 +1,92 @@
-<h1 align="center">Hi, I'm Liberty Murape 👋</h1>
-<p align="center">
-  <b>Software developer building AI, fintech and connectivity tools for African small businesses.</b><br/>
-  Full-stack · Python · TypeScript / Next.js · C# / .NET · Java / Spring Boot · Node.js
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://github.com/LibertyMrape?tab=repositories"><img src="https://img.shields.io/badge/Portfolio-4%20flagship%20projects-2ea44f?style=for-the-badge" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/libertymurape/"><img src="https://img.shields.io/badge/Open%20to-work%20%26%20collaboration-0a66c2?style=for-the-badge" alt="Open to work"/></a>
-</p>
+# hey, i'm liberty 👋
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=10B981&center=true&vCenter=true&width=720&lines=software+developer+%C2%B7+fintech+%C2%B7+applied+ai;ex-devops+intern+%40+bancabc+zimbabwe;building+for+african+smes;harare%2C+zimbabwe" alt="software developer · fintech · applied ai · ex-devops intern @ bancabc · harare, zimbabwe" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/FULL--STACK_DEVELOPER-10B981?style=for-the-badge" />
+<img src="https://img.shields.io/badge/FINTECH-F59E0B?style=for-the-badge" />
+<img src="https://img.shields.io/badge/APPLIED_AI-14B8A6?style=for-the-badge" />
+<img src="https://img.shields.io/badge/DEVOPS-A78BFA?style=for-the-badge" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/production_experience-12_months-10B981?style=flat-square" />
+<img src="https://img.shields.io/badge/tests_passing-346-2ea043?style=flat-square" />
+<img src="https://img.shields.io/badge/live_demos-3-F59E0B?style=flat-square" />
+<img src="https://img.shields.io/badge/fuel-tea_%26_sadza-A78BFA?style=flat-square" />
+
+</div>
 
 ---
 
-### 🚀 What I build
+<img src="https://img.shields.io/badge/%F0%9F%A7%A0_what_i_do-10B981?style=for-the-badge" />
 
-Small and medium businesses run most of Africa's economy, but they are badly served by banks, telcos and IT vendors.
-My projects tackle that gap with practical, explainable AI — software that works offline first, runs on modest hardware,
-and explains its decisions in plain language.
+- 💳 **fintech** → explainable credit scoring, loan affordability, fraud detection on mobile-money data
+- 🤖 **applied ai** → llm features with hard guardrails: the model advises, deterministic code decides
+- ⚙️ **devops** → spring boot on linux, systemd + nginx, ci/cd with github actions, docker, vercel
+- 🧩 **full-stack** → next.js, typescript, fastapi, asp.net core, spring boot, sql server, postgres
+- 📱 **mobile** → flutter (shipped toolchain upgrades on a production banking super app)
 
-### ⭐ Featured projects
+<img src="https://img.shields.io/badge/%F0%9F%A7%B0_the_toolbox-14B8A6?style=for-the-badge" />
 
-| Project | What it does | Stack |
-|---|---|---|
-| 💳 **[Cash-Flow Credit Assistant](https://github.com/LibertyMrape/cashflow-credit-assistant)** | Reads a merchant's sales and mobile-money history, gives an explainable credit score, recommends a loan they can actually afford, and flags fraud patterns. | Python · FastAPI · scikit-learn · Next.js |
-| 🛍️ **[Shopfront Builder](https://github.com/LibertyMrape/shopfront-builder)** | Describe your business in one sentence and AI builds you a working mobile mini-shop — catalogue, cart, mobile-money checkout, QR & WhatsApp sharing. | Next.js · TypeScript · Tailwind · SQLite |
-| 🛠️ **[AI IT Department](https://github.com/LibertyMrape/ai-it-department)** | An AI "IT person" for businesses with no IT staff: diagnoses slow internet, sizes the right connectivity and cloud package, and runs a security check. | C# · .NET 9 · ASP.NET Core · CLI |
-| 📞 **[Branded Calls](https://github.com/LibertyMrape/branded-calls)** | Verified business caller ID — customers see the business's verified name and logo instead of an unknown number, stopping impersonation scams. Signed call tokens inspired by STIR/SHAKEN. | Java 21 · Spring Boot · JWS (ES256) |
+```bash
+$ cat stack.txt
+languages   java  python  typescript  c#  dart  sql  php  javascript
+backend     spring-boot  hibernate  fastapi  asp.net-core  node.js  laravel
+frontend    next.js  react  tailwind  flutter
+data        sql-server  postgres  pandas  numpy  scikit-learn
+devops      linux  systemd  nginx  docker  github-actions  vercel  gradle  maven
+$ █
+```
 
-### 🧰 Tech I work with
+<img align="center" src="https://skillicons.dev/icons?i=java,spring,python,fastapi,ts,nextjs,react,nodejs,cs,dotnet,flutter,dart,postgres,docker,linux,nginx,githubactions,vercel,tailwind,php,laravel&perline=11" alt="stack" />
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript"/>
-  <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white" alt="Next.js"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white" alt="C#"/>
-  <img src="https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white" alt=".NET"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=white" alt="Spring Boot"/>
-  <img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/Tailwind-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-</p>
+<img src="https://img.shields.io/badge/%F0%9F%9A%80_featured_work-F59E0B?style=for-the-badge" />
 
-### 📈 GitHub stats
+| project | what it does | stack | try it |
+|---|---|---|---|
+| 💳 **[cash-flow credit assistant](https://github.com/LibertyMrape/cashflow-credit-assistant)** | scores a merchant from sales & mobile-money history, explains *why*, sizes a loan they can actually repay, flags fraud | python · fastapi · scikit-learn · next.js | [**live demo →**](https://cashflow-credit-assistant.vercel.app) |
+| 🛍️ **[shopfront builder](https://github.com/LibertyMrape/shopfront-builder)** | describe your business in one sentence, get a working mobile mini-shop with mobile-money checkout, whatsapp & qr sharing | next.js · typescript · postgres · playwright | [**live demo →**](https://shopfront-builder.vercel.app) |
+| 🛠️ **[ai it department](https://github.com/LibertyMrape/ai-it-department)** | an ai "it person" for offices with no it staff: diagnoses slow internet, sizes connectivity & cloud plans, checks tls/spf/dmarc | c# · .net 9 · asp.net core · cli | [screenshots](https://github.com/LibertyMrape/ai-it-department#-screenshots) |
+| 📞 **[branded calls](https://github.com/LibertyMrape/branded-calls)** | verified business caller id: es256-signed call tokens (stir/shaken-style), kyc registry, spoof & replay detection | java 21 · spring boot · jws | [screenshots](https://github.com/LibertyMrape/branded-calls#screenshots) |
 
-<p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=LibertyMrape&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats"/>
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LibertyMrape&layout=compact&hide_border=true" alt="Top languages"/>
-</p>
+<img src="https://img.shields.io/badge/%F0%9F%8F%A6_experience-A78BFA?style=for-the-badge" />
 
-### 🤝 Let's connect
+**devops & software development intern · bancabc zimbabwe (atlas mara group)** · *sep 2025 – aug 2026*
+- built the **board register** (spring boot + sql server) and shipped it to production linux as a systemd service behind nginx
+- kept the **a360 digital-banking super app** healthy: hikaricp pool exhaustion, native-thread ooms, orphaned-fk hibernate errors
+- traced bill-payment failures (zesa prepaid, cimas, uz) to root cause: hash mismatches, soap timeouts, float exhaustion
 
-I'm open to junior/graduate developer roles, internships, and collaborations on fintech, AI and SME tooling.
-- 💼 LinkedIn: [linkedin.com/in/libertymurape](https://www.linkedin.com/in/libertymurape/)
-- 📫 Email: [libertymurape@gmail.com](mailto:libertymurape@gmail.com)
-- 📍 Location: Harare, Zimbabwe
+<img src="https://img.shields.io/badge/%E2%9A%A1_currently-10B981?style=for-the-badge" />
+
+> final year at **harare institute of technology**. building software for the people who actually run this economy: the vendor at mbare musika, the salon on the corner, the hardware shop that lives on ecocash and whatsapp. if it doesn't work on a cheap phone over 3g, it doesn't work.
+
+<img src="https://img.shields.io/badge/%F0%9F%92%A5_known_limitations-F59E0B?style=for-the-badge" />
+
+- will write a test for the bug before fixing it. yes, even at 1am
+- reads production logs for fun (bancabc ruined me)
+- cannot leave a `TODO` alone in a codebase
+- every feature is designed around load-shedding and 3g by default
+- dark mode only. the emerald accent is non-negotiable
+
+---
+
+<div align="center">
+
+<a href="https://libertymurape.vercel.app"><img src="https://img.shields.io/badge/portfolio-10B981?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/libertymurape/"><img src="https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="mailto:libertymurape@gmail.com"><img src="https://img.shields.io/badge/say_hi-14B8A6?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://libertymurape.vercel.app/cv.pdf"><img src="https://img.shields.io/badge/download_cv-F59E0B?style=for-the-badge&logo=readdotcv&logoColor=white" /></a>
+
+<br/><br/>
+
+<img src="https://raw.githubusercontent.com/LibertyMrape/LibertyMrape/main/profile-3d-contrib/profile-night-green.svg" alt="3d contribution graph" width="100%" />
+
+<br/>
+
+<sub>📍 harare, zimbabwe · open to graduate roles & internships · built between power cuts.</sub>
+
+</div>
