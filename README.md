@@ -54,3 +54,5 @@ and explains its decisions in plain language.
 
 I'm open to junior/graduate developer roles, internships, and collaborations on fintech, AI and SME tooling.
 - 💼 LinkedIn: [linkedin.com/in/libertymurape](https://www.linkedin.com/in/libertymurape/)
+- 📫 Email: [libertymurape@gmail.com](mailto:libertymurape@gmail.com)
+- 📍 Location: Harare, Zimbabwe
