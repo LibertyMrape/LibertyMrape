@@ -2,7 +2,7 @@
 
 # hey, i'm liberty 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=10B981&center=true&vCenter=true&width=720&lines=software+developer+%C2%B7+fintech+%C2%B7+applied+ai;ex-devops+intern+%40+bancabc+zimbabwe;building+for+african+smes;harare%2C+zimbabwe" alt="software developer · fintech · applied ai · ex-devops intern @ bancabc · harare, zimbabwe" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=10B981&center=true&vCenter=true&width=720&lines=software+developer+%C2%B7+fintech+%C2%B7+applied+ai;48%2B+production+deployments+%40+bancabc;flutter+%C2%B7+spring+boot+%C2%B7+next.js;building+for+african+smes;harare%2C+zimbabwe" alt="software developer · fintech · applied ai · ex-devops intern @ bancabc · harare, zimbabwe" />
 
 <br/>
 
@@ -10,10 +10,12 @@
 <img src="https://img.shields.io/badge/FINTECH-F59E0B?style=for-the-badge" />
 <img src="https://img.shields.io/badge/APPLIED_AI-14B8A6?style=for-the-badge" />
 <img src="https://img.shields.io/badge/DEVOPS-A78BFA?style=for-the-badge" />
+<img src="https://img.shields.io/badge/FLUTTER_MOBILE-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
 
 <br/><br/>
 
 <img src="https://img.shields.io/badge/production_experience-12_months-10B981?style=flat-square" />
+<img src="https://img.shields.io/badge/production_deployments-48%2B-0EA5E9?style=flat-square" />
 <img src="https://img.shields.io/badge/tests_passing-346-2ea043?style=flat-square" />
 <img src="https://img.shields.io/badge/live_demos-3-F59E0B?style=flat-square" />
 <img src="https://img.shields.io/badge/fuel-tea_%26_sadza-A78BFA?style=flat-square" />
@@ -29,9 +31,9 @@
 
 - 💳 **fintech** → explainable credit scoring, loan affordability, fraud detection on mobile-money data
 - 🤖 **applied ai** → llm features with hard guardrails: the model advises, deterministic code decides
-- ⚙️ **devops** → spring boot on linux, systemd + nginx, ci/cd with github actions, docker, vercel
+- ⚙️ **devops** → 48+ production deployments of payment-integration services across multiple linux servers; systemd, nginx, ci/cd pipelines, docker, vercel
 - 🧩 **full-stack** → next.js, typescript, fastapi, asp.net core, spring boot, sql server, postgres
-- 📱 **mobile** → flutter (shipped toolchain upgrades on a production banking super app)
+- 📱 **mobile** → flutter & dart: supported the a360 banking super app and the bancabc visa application through the release pipeline
 
 <img src="https://img.shields.io/badge/%F0%9F%A7%B0_the_toolbox-14B8A6?style=for-the-badge" />
 
@@ -39,13 +41,15 @@
 $ cat stack.txt
 languages   java  python  typescript  c#  dart  sql  php  javascript
 backend     spring-boot  hibernate  fastapi  asp.net-core  node.js  laravel
-frontend    next.js  react  tailwind  flutter
+frontend    next.js  react  tailwind
+mobile      flutter  dart  android (gradle, kotlin, release signing)
 data        sql-server  postgres  pandas  numpy  scikit-learn
-devops      linux  systemd  nginx  docker  github-actions  vercel  gradle  maven
+devops      linux  systemd  nginx  docker  ci/cd  github-actions  vercel  gradle  maven
+payments    rest  soap  bill-payment integrations  mobile money  card (visa) apps
 $ █
 ```
 
-<img align="center" src="https://skillicons.dev/icons?i=java,spring,python,fastapi,ts,nextjs,react,nodejs,cs,dotnet,flutter,dart,postgres,docker,linux,nginx,githubactions,vercel,tailwind,php,laravel&perline=11" alt="stack" />
+<img align="center" src="https://skillicons.dev/icons?i=java,spring,python,fastapi,ts,nextjs,react,nodejs,cs,dotnet,flutter,dart,postgres,docker,linux,nginx,githubactions,vercel,tailwind,php,laravel,kotlin,androidstudio&perline=12" alt="stack" />
 
 <img src="https://img.shields.io/badge/%F0%9F%9A%80_featured_work-F59E0B?style=for-the-badge" />
 
@@ -58,10 +62,18 @@ $ █
 
 <img src="https://img.shields.io/badge/%F0%9F%8F%A6_experience-A78BFA?style=for-the-badge" />
 
-**devops & software development intern · bancabc zimbabwe (atlas mara group)** · *sep 2025 – aug 2026*
-- built the **board register** (spring boot + sql server) and shipped it to production linux as a systemd service behind nginx
-- kept the **a360 digital-banking super app** healthy: hikaricp pool exhaustion, native-thread ooms, orphaned-fk hibernate errors
-- traced bill-payment failures (zesa prepaid, cimas, uz) to root cause: hash mismatches, soap timeouts, float exhaustion
+```bash
+$ cat experience.log
+[sep 2025 → aug 2026]  devops & software development intern
+                       bancabc zimbabwe (atlas mara group) · technology services · devops team · harare
+```
+
+- 🚀 **48+ production deployments** of payment-integration services across multiple servers (linux, systemd, nginx)
+- 📱 supported the **a360 digital-banking super app** (flutter) and the **bancabc visa application** through the deployment pipeline
+- 🔧 upgraded the a360 android toolchain (agp, kotlin, gradle wrapper, release signing) and migrated breaking flutter dependencies
+- 💸 traced bill-payment failures (zesa prepaid, cimas, uz) to root cause: request-hash mismatches, soap timeouts, float exhaustion
+- 🩺 production firefighting: hikaricp pool exhaustion, native-thread ooms, orphaned-fk hibernate errors in spring boot services
+- 🏛️ built the **board register** (spring boot + sql server) for four abc holdings entities and a **data-centre visitor logging system**
 
 <img src="https://img.shields.io/badge/%E2%9A%A1_currently-10B981?style=for-the-badge" />
 
