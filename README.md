@@ -2,7 +2,7 @@
 
 # hey, i'm liberty 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=10B981&center=true&vCenter=true&width=720&lines=software+developer+%C2%B7+fintech+%C2%B7+applied+ai;48%2B+production+deployments+%40+bancabc;flutter+%C2%B7+spring+boot+%C2%B7+next.js;building+for+african+smes;harare%2C+zimbabwe" alt="software developer · fintech · applied ai · ex-devops intern @ bancabc · harare, zimbabwe" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=10B981&center=true&vCenter=true&width=720&lines=final-year+cs+engineer+who+ships+to+production;ai+%C2%B7+software+%C2%B7+devops+%C2%B7+mlops+%C2%B7+security;48%2B+production+deployments+%40+bancabc;flutter+%C2%B7+spring+boot+%C2%B7+next.js;building+for+african+smes;harare%2C+zimbabwe" alt="software developer · fintech · applied ai · ex-devops intern @ bancabc · harare, zimbabwe" />
 
 <br/>
 
@@ -26,6 +26,20 @@
 </div>
 
 ---
+
+> **i don't just write code. i take it to production.**
+> final-year computer science at **harare institute of technology** (class of 2027). 12 months on bancabc zimbabwe's devops team, **48+ production deployments** of payment-integration services, and five open-source products with live demos, built for the businesses that run on mobile money. the ai advises, deterministic code decides, and nothing ships without tests.
+
+<img src="https://img.shields.io/badge/%F0%9F%8E%AF_open_to-F59E0B?style=for-the-badge" />
+
+```bash
+$ cat open_to.txt
+roles        ai engineer · software engineer · full-stack · devops · mlops · cybersecurity · flutter/mobile
+engagement   graduate roles · internships · contract · remote / hybrid / on-site
+also         hackathons · tech expos · open-source collaboration · demos & talks
+based        harare, zimbabwe (utc+2) · open to relocation & remote
+response     < 24h → libertymurape@gmail.com
+```
 
 <img src="https://img.shields.io/badge/%F0%9F%A7%A0_what_i_do-10B981?style=for-the-badge" />
 
@@ -78,7 +92,7 @@ $ cat experience.log
 
 <img src="https://img.shields.io/badge/%E2%9A%A1_currently-10B981?style=for-the-badge" />
 
-> final year at **harare institute of technology**. building software for the people who actually run this economy: the vendor at mbare musika, the salon on the corner, the hardware shop that lives on ecocash and whatsapp. if it doesn't work on a cheap phone over 3g, it doesn't work.
+> final year at **harare institute of technology**, building since a level in 2021. building software for the people who actually run this economy: the vendor at mbare musika, the salon on the corner, the hardware shop that lives on ecocash and whatsapp. if it doesn't work on a cheap phone over 3g, it doesn't work.
 
 <img src="https://img.shields.io/badge/%F0%9F%92%A5_known_limitations-F59E0B?style=for-the-badge" />
 
@@ -103,6 +117,6 @@ $ cat experience.log
 
 <br/>
 
-<sub>📍 harare, zimbabwe · open to graduate roles & internships · built between power cuts.</sub>
+<sub>📍 harare, zimbabwe · open to ai · software · devops · mlops · security roles, hackathons & collabs · built between power cuts.</sub>
 
 </div>
