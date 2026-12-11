@@ -1,122 +1,128 @@
 <div align="center">
 
-# hey, i'm liberty 👋
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&pause=700&color=F5B942&center=true&vCenter=true&width=720&lines=%5B+OK+%5D+booting+cmdr%40liberty+...;%5B+OK+%5D+systems+nominal+%C2%B7+clearance+L5;%5B+OK+%5D+channel+open" alt="[ OK ] booting cmdr@liberty · systems nominal · channel open" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=900&color=10B981&center=true&vCenter=true&width=720&lines=final-year+cs+engineer+who+ships+to+production;ai+%C2%B7+software+%C2%B7+devops+%C2%B7+mlops+%C2%B7+security;48%2B+production+deployments+%40+bancabc;flutter+%C2%B7+spring+boot+%C2%B7+next.js;building+for+african+smes;harare%2C+zimbabwe" alt="software developer · fintech · applied ai · ex-devops intern @ bancabc · harare, zimbabwe" />
+# Liberty Murape
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=900&color=38BDF8&center=true&vCenter=true&width=760&lines=Final+Year+Computer+Science+Engineer;I+don't+just+write+code.+I+take+it+to+production.;48%2B+production+deployments+%40+BancABC;Core+banking+upgrade+%C2%B7+Disaster+Recovery+%C2%B7+Oracle;AI+%C2%B7+Software+%C2%B7+DevOps+%C2%B7+MLOps+%C2%B7+Security;Harare%2C+Zimbabwe+%C2%B7+open+to+the+next+mission" alt="Final Year Computer Science Engineer · 48+ production deployments · core banking upgrade · disaster recovery · Oracle" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/FULL--STACK_DEVELOPER-10B981?style=for-the-badge" />
-<img src="https://img.shields.io/badge/FINTECH-F59E0B?style=for-the-badge" />
-<img src="https://img.shields.io/badge/APPLIED_AI-14B8A6?style=for-the-badge" />
-<img src="https://img.shields.io/badge/DEVOPS-A78BFA?style=for-the-badge" />
-<img src="https://img.shields.io/badge/FLUTTER_MOBILE-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
+<img src="https://img.shields.io/badge/RANK-CHIEF_ENGINEER-F5B942?style=for-the-badge&labelColor=0B1220" />
+<img src="https://img.shields.io/badge/STATUS-OPEN_TO_ROLES_%C2%B7_COLLABS_%C2%B7_HACKATHONS-38BDF8?style=for-the-badge&labelColor=0B1220" />
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/production_experience-12_months-10B981?style=flat-square" />
-<img src="https://img.shields.io/badge/production_deployments-48%2B-0EA5E9?style=flat-square" />
-<img src="https://img.shields.io/badge/tests_passing-346-2ea043?style=flat-square" />
-<img src="https://img.shields.io/badge/live_demos-4-F59E0B?style=flat-square" />
-<img src="https://img.shields.io/badge/fuel-tea_%26_sadza-A78BFA?style=flat-square" />
+<img src="https://img.shields.io/badge/production_deployments-48%2B-F5B942?style=flat-square&labelColor=0B1220" />
+<img src="https://img.shields.io/badge/core_banking-upgrade-38BDF8?style=flat-square&labelColor=0B1220" />
+<img src="https://img.shields.io/badge/disaster_recovery-server_rooms-38BDF8?style=flat-square&labelColor=0B1220" />
+<img src="https://img.shields.io/badge/open--source_products-5-F5B942?style=flat-square&labelColor=0B1220" />
+<img src="https://img.shields.io/badge/live_demos-4-38BDF8?style=flat-square&labelColor=0B1220" />
+
 <br/><br/>
 
-<a href="https://libertymurape.vercel.app"><img src="https://img.shields.io/badge/%F0%9F%8C%90_visit_my_portfolio-libertymurape.vercel.app-10B981?style=for-the-badge" alt="Visit my portfolio: libertymurape.vercel.app" /></a>
+<a href="https://libertymurape.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6_ENTER_COMMAND_CENTRE-libertymurape.vercel.app-38BDF8?style=for-the-badge&labelColor=0B1220" alt="Enter the command centre: libertymurape.vercel.app" /></a>
 
 </div>
 
 ---
 
-> **i don't just write code. i take it to production.**
-> final-year computer science at **harare institute of technology** (class of 2027). 12 months on bancabc zimbabwe's devops team, **48+ production deployments** of payment-integration services, and five open-source products with live demos, built for the businesses that run on mobile money. the ai advises, deterministic code decides, and nothing ships without tests.
+### `// 01 · MISSION BRIEF`
 
-<img src="https://img.shields.io/badge/%F0%9F%8E%AF_open_to-F59E0B?style=for-the-badge" />
+> **I don't just write code. I take it to production.**
+>
+> Final Year Computer Science Engineer at the **Harare Institute of Technology** (class of 2027). For 12 months on **BancABC Zimbabwe's** DevOps team I shipped **48+ production deployments** of payment-integration services, was part of the **core banking system upgrade**, and supported **disaster recovery** for the bank's server rooms, on Linux, Oracle and SQL Server, with real money on the line.
+>
+> Off the clock I build what Africa's small businesses need: five open-source products, four with live demos. My rule: **the AI advises, deterministic code decides, and nothing ships without tests.**
 
 ```bash
-$ cat open_to.txt
-roles        ai engineer · software engineer · full-stack · devops · mlops · cybersecurity · flutter/mobile
+cmdr@liberty:~$ cat open_to.txt
+roles        AI Engineer · Software Engineer · Full-Stack · DevOps · MLOps · Cybersecurity · Flutter
 engagement   graduate roles · internships · contract · remote / hybrid / on-site
 also         hackathons · tech expos · open-source collaboration · demos & talks
-based        harare, zimbabwe (utc+2) · open to relocation & remote
+based        Harare, Zimbabwe (UTC+2) · open to relocation & remote
 response     < 24h → libertymurape@gmail.com
 ```
 
-<img src="https://img.shields.io/badge/%F0%9F%A7%A0_what_i_do-10B981?style=for-the-badge" />
-
-- 💳 **fintech** → explainable credit scoring, loan affordability, fraud detection on mobile-money data
-- 🤖 **applied ai** → llm features with hard guardrails: the model advises, deterministic code decides
-- ⚙️ **devops** → 48+ production deployments of payment-integration services across multiple linux servers; systemd, nginx, ci/cd pipelines, docker, vercel
-- 🧩 **full-stack** → next.js, typescript, fastapi, asp.net core, spring boot, sql server, postgres
-- 📱 **mobile** → flutter & dart: supported the a360 banking super app and the bancabc visa application through the release pipeline
-
-<img src="https://img.shields.io/badge/%F0%9F%A7%B0_the_toolbox-14B8A6?style=for-the-badge" />
+### `// 02 · SERVICE RECORD`
 
 ```bash
-$ cat stack.txt
-languages   java  python  typescript  c#  dart  sql  php  javascript
-backend     spring-boot  hibernate  fastapi  asp.net-core  node.js  laravel
-frontend    next.js  react  tailwind
-mobile      flutter  dart  android (gradle, kotlin, release signing)
-data        sql-server  postgres  pandas  numpy  scikit-learn
-devops      linux  systemd  nginx  docker  ci/cd  github-actions  vercel  gradle  maven
-payments    rest  soap  bill-payment integrations  mobile money  card (visa) apps
-$ █
+cmdr@liberty:~$ cat service_record.log
+[2025-09 → 2026-08]  DevOps & Software Development Intern
+                     BancABC Zimbabwe (Atlas Mara Group) · Technology Services · Harare
 ```
 
-<img align="center" src="https://skillicons.dev/icons?i=java,spring,python,fastapi,ts,nextjs,react,nodejs,cs,dotnet,flutter,dart,postgres,docker,linux,nginx,githubactions,vercel,tailwind,php,laravel,kotlin,androidstudio&perline=12" alt="stack" />
+| | operation | |
+|:--:|---|---|
+| 🚀 | **48+ production deployments** of payment-integration services across multiple Linux servers | `systemd` `nginx` `ci/cd` |
+| 🏦 | Involved in the **core banking system upgrade**: cut-over support, testing and post-upgrade stabilisation | `core banking` `oracle` |
+| 🛡️ | Supported **disaster recovery** for the server rooms: DR readiness, failover testing and recovery runbooks | `dr` `linux` |
+| 📱 | Moved the **A360 super app** (Flutter) and the **BancABC Visa application** through the deployment pipeline | `flutter` `android` |
+| 💸 | Traced bill-payment failures (ZESA prepaid, CIMAS, UZ) to root cause: hash mismatches, SOAP timeouts, float exhaustion | `soap` `rest` |
+| 🩺 | Production firefighting on Spring Boot: HikariCP pool exhaustion, native-thread OOMs, orphaned-FK Hibernate errors | `spring` `oracle` `sql server` |
+| 🏛️ | Built the **Board Register** for four ABC Holdings entities and a **Data Centre Visitor Logging System** | `spring boot` `sql server` |
 
-<img src="https://img.shields.io/badge/%F0%9F%9A%80_featured_work-F59E0B?style=for-the-badge" />
+### `// 03 · OPERATIONS`
 
-| project | what it does | stack | try it |
+| operation | mission | stack | status |
 |---|---|---|---|
-| 💳 **[cash-flow credit assistant](https://github.com/LibertyMrape/cashflow-credit-assistant)** | scores a merchant from sales & mobile-money history, explains *why*, sizes a loan they can actually repay, flags fraud | python · fastapi · scikit-learn · next.js | [**live demo →**](https://cashflow-credit-assistant.vercel.app) |
-| 🛍️ **[shopfront builder](https://github.com/LibertyMrape/shopfront-builder)** | describe your business in one sentence, get a working mobile mini-shop with mobile-money checkout, whatsapp & qr sharing | next.js · typescript · postgres · playwright | [**live demo →**](https://shopfront-builder.vercel.app) |
-| 🥔 **[mbaretrade ai](https://github.com/LibertyMrape/mbaretrade-ai)** | an ai haggler for mbare musika produce traders: negotiates in english, shona & ndebele, in usd or zig, and can never cross its price limit | python · fastapi · next.js · llm | [**live demo →**](https://mbaretrade-ai.vercel.app) |
-| 🛠️ **[ai it department](https://github.com/LibertyMrape/ai-it-department)** | an ai "it person" for offices with no it staff: diagnoses slow internet, sizes connectivity & cloud plans, checks tls/spf/dmarc | c# · .net 9 · asp.net core · cli | [screenshots](https://github.com/LibertyMrape/ai-it-department#-screenshots) |
-| 📞 **[branded calls](https://github.com/LibertyMrape/branded-calls)** | verified business caller id: es256-signed call tokens (stir/shaken-style), kyc registry, spoof & replay detection | java 21 · spring boot · jws | [screenshots](https://github.com/LibertyMrape/branded-calls#screenshots) |
+| 💳 **[cash-flow credit assistant](https://github.com/LibertyMrape/cashflow-credit-assistant)** | scores a merchant from sales & mobile-money history, explains *why*, sizes a loan they can repay, flags fraud | python · fastapi · scikit-learn · next.js | [**▶ live**](https://cashflow-credit-assistant.vercel.app) |
+| 🛍️ **[shopfront builder](https://github.com/LibertyMrape/shopfront-builder)** | one sentence in, a working mobile mini-shop out: mobile-money checkout, whatsapp & qr sharing | next.js · typescript · postgres | [**▶ live**](https://shopfront-builder.vercel.app) |
+| 🥔 **[mbaretrade ai](https://github.com/LibertyMrape/mbaretrade-ai)** | an ai haggler for mbare musika traders: english, shona & ndebele, usd or zig, and it can never cross its price limit | python · fastapi · next.js · llm | [**▶ live**](https://mbaretrade-ai.vercel.app) |
+| 🛠️ **[ai it department](https://github.com/LibertyMrape/ai-it-department)** | an ai "it person" for offices without one: diagnoses slow internet, sizes connectivity & cloud, checks tls/spf/dmarc | c# · .net 9 · asp.net core | [screenshots](https://github.com/LibertyMrape/ai-it-department#-screenshots) |
+| 📞 **[branded calls](https://github.com/LibertyMrape/branded-calls)** | verified business caller id: es256-signed call tokens, kyc registry, spoof & replay detection | java 21 · spring boot · jws | [screenshots](https://github.com/LibertyMrape/branded-calls#screenshots) |
 
-<img src="https://img.shields.io/badge/%F0%9F%8F%A6_experience-A78BFA?style=for-the-badge" />
+### `// 04 · ARSENAL`
 
 ```bash
-$ cat experience.log
-[sep 2025 → aug 2026]  devops & software development intern
-                       bancabc zimbabwe (atlas mara group) · technology services · devops team · harare
+cmdr@liberty:~$ cat arsenal.txt
+languages    java  python  typescript  c#  dart  kotlin  sql  php  javascript
+backend      spring-boot  hibernate  fastapi  asp.net-core  node.js  laravel
+frontend     next.js  react  tailwind
+mobile       flutter  dart  android (gradle, kotlin, release signing)
+data         oracle  sql-server  postgres  pandas  scikit-learn
+ops          linux  systemd  nginx  docker  ci/cd  github-actions  vercel  disaster-recovery
+security     signed tokens (jws)  tls/spf/dmarc checks  red-team test suites  cisco netacad ethical hacking
 ```
 
-- 🚀 **48+ production deployments** of payment-integration services across multiple servers (linux, systemd, nginx)
-- 📱 supported the **a360 digital-banking super app** (flutter) and the **bancabc visa application** through the deployment pipeline
-- 🔧 upgraded the a360 android toolchain (agp, kotlin, gradle wrapper, release signing) and migrated breaking flutter dependencies
-- 💸 traced bill-payment failures (zesa prepaid, cimas, uz) to root cause: request-hash mismatches, soap timeouts, float exhaustion
-- 🩺 production firefighting: hikaricp pool exhaustion, native-thread ooms, orphaned-fk hibernate errors in spring boot services
-- 🏛️ built the **board register** (spring boot + sql server) for four abc holdings entities and a **data-centre visitor logging system**
+<p align="center">
+<img src="https://skillicons.dev/icons?i=java,spring,python,fastapi,ts,nextjs,react,nodejs,cs,dotnet,flutter,dart,kotlin,postgres,docker,linux,nginx,githubactions,vercel,tailwind,php,laravel&perline=11&theme=dark" alt="arsenal" />
+</p>
 
-<img src="https://img.shields.io/badge/%E2%9A%A1_currently-10B981?style=for-the-badge" />
+### `// 05 · GROWTH LOG`
 
-> final year at **harare institute of technology**, building since a level in 2021. building software for the people who actually run this economy: the vendor at mbare musika, the salon on the corner, the hardware shop that lives on ecocash and whatsapp. if it doesn't work on a cheap phone over 3g, it doesn't work.
+```bash
+cmdr@liberty:~$ git log --oneline --reverse journey
+2021  init: A Level at Allan Wilson Technical Boys High · first python, sql & html
+2023  feat: B Tech Hons Computer Science @ HIT · java, c#, networking · Cisco NetAcad certs
+2024  feat: full-stack · laravel, node.js, react/next.js, typescript
+2025  deploy: BancABC devops · 48+ prod deployments · core banking upgrade · disaster recovery
+2026  release: applied ai & fintech · 5 open-source products · 4 live demos
+2027  next: graduation · ready for the next mission
+```
 
-<img src="https://img.shields.io/badge/%F0%9F%92%A5_known_limitations-F59E0B?style=for-the-badge" />
+### `// 06 · KNOWN LIMITATIONS`
 
-- will write a test for the bug before fixing it. yes, even at 1am
-- reads production logs for fun (bancabc ruined me)
-- cannot leave a `TODO` alone in a codebase
-- every feature is designed around load-shedding and 3g by default
-- dark mode only. the emerald accent is non-negotiable
+- writes the failing test before the fix. yes, even at 1am
+- reads production logs for fun (BancABC ruined me)
+- every feature is designed for load-shedding and 3G by default
+- has a disaster recovery plan for his disaster recovery plan
 
 ---
 
 <div align="center">
 
-<a href="https://libertymurape.vercel.app"><img src="https://img.shields.io/badge/portfolio-10B981?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+### `// 07 · OPEN CHANNEL`
+
+<a href="https://libertymurape.vercel.app"><img src="https://img.shields.io/badge/portfolio-0B1220?style=for-the-badge&logo=vercel&logoColor=38BDF8" /></a>
 <a href="https://www.linkedin.com/in/libertymurape/"><img src="https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:libertymurape@gmail.com"><img src="https://img.shields.io/badge/say_hi-14B8A6?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://libertymurape.vercel.app/cv.pdf"><img src="https://img.shields.io/badge/download_cv-F59E0B?style=for-the-badge&logo=readdotcv&logoColor=white" /></a>
+<a href="mailto:libertymurape@gmail.com?subject=Let's%20talk"><img src="https://img.shields.io/badge/email_me-F5B942?style=for-the-badge&logo=gmail&logoColor=0B1220" /></a>
+<a href="https://libertymurape.vercel.app/cv.pdf"><img src="https://img.shields.io/badge/download_cv-38BDF8?style=for-the-badge&logo=readdotcv&logoColor=0B1220" /></a>
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/LibertyMrape/LibertyMrape/main/profile-3d-contrib/profile-night-green.svg" alt="3d contribution graph" width="100%" />
+<img src="https://raw.githubusercontent.com/LibertyMrape/LibertyMrape/main/profile-3d-contrib/profile-night-view.svg" alt="3d contribution graph" width="100%" />
 
-<br/>
-
-<sub>📍 harare, zimbabwe · open to ai · software · devops · mlops · security roles, hackathons & collabs · built between power cuts.</sub>
+<sub>📍 Harare, Zimbabwe · cmdr@liberty · built between power cuts</sub>
 
 </div>
