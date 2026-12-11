@@ -17,7 +17,7 @@
 <img src="https://img.shields.io/badge/production_experience-12_months-10B981?style=flat-square" />
 <img src="https://img.shields.io/badge/production_deployments-48%2B-0EA5E9?style=flat-square" />
 <img src="https://img.shields.io/badge/tests_passing-346-2ea043?style=flat-square" />
-<img src="https://img.shields.io/badge/live_demos-3-F59E0B?style=flat-square" />
+<img src="https://img.shields.io/badge/live_demos-4-F59E0B?style=flat-square" />
 <img src="https://img.shields.io/badge/fuel-tea_%26_sadza-A78BFA?style=flat-square" />
 <br/><br/>
 
@@ -57,6 +57,7 @@ $ █
 |---|---|---|---|
 | 💳 **[cash-flow credit assistant](https://github.com/LibertyMrape/cashflow-credit-assistant)** | scores a merchant from sales & mobile-money history, explains *why*, sizes a loan they can actually repay, flags fraud | python · fastapi · scikit-learn · next.js | [**live demo →**](https://cashflow-credit-assistant.vercel.app) |
 | 🛍️ **[shopfront builder](https://github.com/LibertyMrape/shopfront-builder)** | describe your business in one sentence, get a working mobile mini-shop with mobile-money checkout, whatsapp & qr sharing | next.js · typescript · postgres · playwright | [**live demo →**](https://shopfront-builder.vercel.app) |
+| 🥔 **[mbaretrade ai](https://github.com/LibertyMrape/mbaretrade-ai)** | an ai haggler for mbare musika produce traders: negotiates in english, shona & ndebele, in usd or zig, and can never cross its price limit | python · fastapi · next.js · llm | [**live demo →**](https://mbaretrade-ai.vercel.app) |
 | 🛠️ **[ai it department](https://github.com/LibertyMrape/ai-it-department)** | an ai "it person" for offices with no it staff: diagnoses slow internet, sizes connectivity & cloud plans, checks tls/spf/dmarc | c# · .net 9 · asp.net core · cli | [screenshots](https://github.com/LibertyMrape/ai-it-department#-screenshots) |
 | 📞 **[branded calls](https://github.com/LibertyMrape/branded-calls)** | verified business caller id: es256-signed call tokens (stir/shaken-style), kyc registry, spoof & replay detection | java 21 · spring boot · jws | [screenshots](https://github.com/LibertyMrape/branded-calls#screenshots) |
 
