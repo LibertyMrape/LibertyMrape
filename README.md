@@ -8,7 +8,7 @@
 
 <br/>
 
-<img src="https://img.shields.io/badge/RANK-CHIEF_ENGINEER-F5B942?style=for-the-badge&labelColor=0B1220" />
+<img src="https://img.shields.io/badge/ROLE-SOFTWARE_ENGINEER_%C2%B7_BACKEND_%C2%B7_DEVOPS_%C2%B7_APPLIED_AI-F5B942?style=for-the-badge&labelColor=0B1220" />
 <img src="https://img.shields.io/badge/STATUS-OPEN_TO_ROLES_%C2%B7_COLLABS_%C2%B7_HACKATHONS-38BDF8?style=for-the-badge&labelColor=0B1220" />
 
 <br/><br/>
@@ -17,7 +17,7 @@
 <img src="https://img.shields.io/badge/core_banking-upgrade-38BDF8?style=flat-square&labelColor=0B1220" />
 <img src="https://img.shields.io/badge/disaster_recovery-server_rooms-38BDF8?style=flat-square&labelColor=0B1220" />
 <img src="https://img.shields.io/badge/open--source_products-5-F5B942?style=flat-square&labelColor=0B1220" />
-<img src="https://img.shields.io/badge/live_demos-4-38BDF8?style=flat-square&labelColor=0B1220" />
+<img src="https://img.shields.io/badge/live_demos-3-38BDF8?style=flat-square&labelColor=0B1220" />
 
 <br/><br/>
 
@@ -33,7 +33,7 @@
 >
 > Final Year Computer Science Engineer at the **Harare Institute of Technology** (class of 2027). For 12 months on **BancABC Zimbabwe's** DevOps team I shipped **48+ production deployments** of payment-integration services, was part of the **core banking system upgrade**, and supported **disaster recovery** for the bank's server rooms, on Linux, Oracle and SQL Server, with real money on the line.
 >
-> Off the clock I build what Africa's small businesses need: five open-source products, four with live demos. My rule: **the AI advises, deterministic code decides, and nothing ships without tests.**
+> Off the clock I build what Africa's small businesses need: five open-source products, three with live demos. My rule: **the AI advises, deterministic code decides, and nothing ships without tests.**
 
 ```bash
 cmdr@liberty:~$ cat open_to.txt
@@ -48,7 +48,7 @@ response     < 24h → libertymurape@gmail.com
 
 ```bash
 cmdr@liberty:~$ cat service_record.log
-[2025-09 → 2026-08]  DevOps & Software Development Intern
+[2025-09 → 2026-08]  Systems Release Analyst & Junior Software Developer Intern
                      BancABC Zimbabwe (Atlas Mara Group) · Technology Services · Harare
 ```
 
@@ -97,7 +97,7 @@ cmdr@liberty:~$ git log --oneline --reverse journey
 2023  feat: B Tech Hons Computer Science @ HIT · java, c#, networking · Cisco NetAcad certs
 2024  feat: full-stack · laravel, node.js, react/next.js, typescript
 2025  deploy: BancABC devops · 48+ prod deployments · core banking upgrade · disaster recovery
-2026  release: applied ai & fintech · 5 open-source products · 4 live demos
+2026  release: applied ai & fintech · 5 open-source products · 3 live demos
 2027  next: graduation · ready for the next mission
 ```
 
