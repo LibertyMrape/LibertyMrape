@@ -106,16 +106,16 @@ cmdr@liberty:~$ git log --oneline --reverse journey
 <!--LIVE_FEED:START-->
 ```bash
 cmdr@liberty:~$ tail -f ~/ops/live_feed.log
+[2026-12-16 17:41]  cashflow-credit-assistant  5759e34  ci: notify profile README on push
+[2026-12-16 17:40]  mbaretrade-ai              45d4fa6  ci: notify profile README on push
+[2026-12-16 17:39]  branded-calls              4f531b1  ci: notify profile README on push
+[2026-12-16 17:39]  ai-it-department           1aae620  ci: notify profile README on push
 [2026-12-15 17:49]  cashflow-credit-assistant  6896ffc  Keep demo sign-in working across serverless instances
 [2026-12-14 19:33]  shopfront-builder          8bb494e  Make the iOS app iPhone only
 [2026-12-14 18:50]  shopfront-builder          3c7f90a  Redesign the screens to a clean, consistent standard
-[2026-12-13 20:25]  cashflow-credit-assistant  a872d50  Fix CI formatting check and refresh README screenshots
 [2026-12-12 16:23]  mbaretrade-ai              d118ca1  feat(demo): land first-time visitors on the trading floor as ...
-[2026-12-11 11:24]  mbaretrade-ai              bdd2d7e  chore(deploy): pin Vercel functions to cpt1 (Cape Town)
-[2026-12-10 13:15]  ai-it-department           478e759  docs: README with architecture, sizing formula, real screensh...
-[2026-12-10 13:15]  ai-it-department           b848cef  ci: GitHub Actions build/test matrix and Docker image
 ```
-<sub>auto-synced by GitHub Actions on every push · latest: [`cashflow-credit-assistant@6896ffc`](https://github.com/LibertyMrape/cashflow-credit-assistant/commit/6896ffc68db046db87c5d7a1cfa9f46d9b1c2cfa) · [`shopfront-builder@8bb494e`](https://github.com/LibertyMrape/shopfront-builder/commit/8bb494e9f39ff5cd814e238843889219afa72fde) · [`mbaretrade-ai@d118ca1`](https://github.com/LibertyMrape/mbaretrade-ai/commit/d118ca1ff7b28d61d439b2feff094b971bd18af1) · [`ai-it-department@478e759`](https://github.com/LibertyMrape/ai-it-department/commit/478e7597e3aaf4e92e7937b25f5c68ef18626a95)</sub>
+<sub>auto-synced by GitHub Actions on every push · latest: [`cashflow-credit-assistant@5759e34`](https://github.com/LibertyMrape/cashflow-credit-assistant/commit/5759e349ec25d481f727e10ee7c76d96d0172dc9) · [`mbaretrade-ai@45d4fa6`](https://github.com/LibertyMrape/mbaretrade-ai/commit/45d4fa65b2dc26cb362eec503e8af7b7788b557d) · [`branded-calls@4f531b1`](https://github.com/LibertyMrape/branded-calls/commit/4f531b199e7e051ed177cb3be574f2e7b9fd9315) · [`ai-it-department@1aae620`](https://github.com/LibertyMrape/ai-it-department/commit/1aae620aa5377ff6c837c5578b8a31d30a496d84)</sub>
 <!--LIVE_FEED:END-->
 
 ### `// 07 · KNOWN LIMITATIONS`
