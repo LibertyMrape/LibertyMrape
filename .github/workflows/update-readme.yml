@@ -1,0 +1,41 @@
+name: Update README live feed
+
+on:
+  repository_dispatch:
+    types: [repo-pushed]      # fired by any of my repos on push
+  push:
+    branches: [main]
+    paths-ignore: ["README.md", "profile-3d-contrib/**"]
+  schedule:
+    - cron: "17 * * * *"      # hourly safety net (also picks up brand-new repos)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-readme
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rebuild live feed
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: python .github/scripts/update_live_feed.py
+      - name: Commit if changed
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add README.md
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git commit -m "chore: sync README live feed${{ github.event.client_payload.repo && format(' ({0})', github.event.client_payload.repo) || '' }}"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1
