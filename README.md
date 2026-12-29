@@ -106,16 +106,16 @@ cmdr@liberty:~$ git log --oneline --reverse journey
 <!--LIVE_FEED:START-->
 ```bash
 cmdr@liberty:~$ tail -f ~/ops/live_feed.log
+[2026-12-29 16:22]  cashflow-credit-assistant  b1c7686  README: test count
+[2026-12-29 16:18]  cashflow-credit-assistant  14d74fb  Console: repayment panel on disbursed loans, portfolio at ris...
 [2026-12-16 17:42]  shopfront-builder          a8c8ef7  ci: notify profile README on push
-[2026-12-16 17:41]  cashflow-credit-assistant  5759e34  ci: notify profile README on push
 [2026-12-16 17:40]  mbaretrade-ai              45d4fa6  ci: notify profile README on push
 [2026-12-16 17:39]  branded-calls              4f531b1  ci: notify profile README on push
 [2026-12-16 17:39]  ai-it-department           1aae620  ci: notify profile README on push
-[2026-12-15 17:49]  cashflow-credit-assistant  6896ffc  Keep demo sign-in working across serverless instances
 [2026-12-14 19:33]  shopfront-builder          8bb494e  Make the iOS app iPhone only
 [2026-12-12 16:23]  mbaretrade-ai              d118ca1  feat(demo): land first-time visitors on the trading floor as ...
 ```
-<sub>auto-synced by GitHub Actions on every push · latest: [`shopfront-builder@a8c8ef7`](https://github.com/LibertyMrape/shopfront-builder/commit/a8c8ef7d1692b13bfed0b5a602c42b52192afcf2) · [`cashflow-credit-assistant@5759e34`](https://github.com/LibertyMrape/cashflow-credit-assistant/commit/5759e349ec25d481f727e10ee7c76d96d0172dc9) · [`mbaretrade-ai@45d4fa6`](https://github.com/LibertyMrape/mbaretrade-ai/commit/45d4fa65b2dc26cb362eec503e8af7b7788b557d) · [`branded-calls@4f531b1`](https://github.com/LibertyMrape/branded-calls/commit/4f531b199e7e051ed177cb3be574f2e7b9fd9315)</sub>
+<sub>auto-synced by GitHub Actions on every push · latest: [`cashflow-credit-assistant@b1c7686`](https://github.com/LibertyMrape/cashflow-credit-assistant/commit/b1c76869d1aff30951c5ec37950ba0feafafa9ea) · [`shopfront-builder@a8c8ef7`](https://github.com/LibertyMrape/shopfront-builder/commit/a8c8ef7d1692b13bfed0b5a602c42b52192afcf2) · [`mbaretrade-ai@45d4fa6`](https://github.com/LibertyMrape/mbaretrade-ai/commit/45d4fa65b2dc26cb362eec503e8af7b7788b557d) · [`branded-calls@4f531b1`](https://github.com/LibertyMrape/branded-calls/commit/4f531b199e7e051ed177cb3be574f2e7b9fd9315)</sub>
 <!--LIVE_FEED:END-->
 
 ### `// 07 · KNOWN LIMITATIONS`
